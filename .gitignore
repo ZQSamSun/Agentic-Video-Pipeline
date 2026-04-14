@@ -1,0 +1,20 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Generated media (keep JSON if you want; uncomment to ignore whole projects)
+projects/*/slide_images/
+projects/*/audio/
+projects/*/*.mp4
+projects/*/segment_*.mp4
+projects/*/concat_list.txt
+!projects/*/slide_images/.gitkeep
+!projects/*/audio/.gitkeep
+
+# Keep pipeline-only repo contents
+storyboard-video-agent/
